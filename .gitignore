@@ -1,0 +1,21 @@
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+
+# Virtual Environment
+venv/
+env/
+
+# Data files (uncomment jika dataset besar)
+# *.csv
+# *.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
